@@ -36,16 +36,22 @@ Reprise : **r5-2 uniquement**. La 1re prise affichait une étiquette avec du tex
 
 Durées réelles : 26,1 s à 30,8 s (r3 et r6 sous 30 s : boucler au montage).
 
-## Voix off — ElevenLabs « Ohdji accent » (`aHCDFO2hSWmiwoMsq1kP`, `eleven_multilingual_v2`)
+## Voix off — ElevenLabs « Arabella » (`Z3R5wn05IrDiVCyEkUrK`, `eleven_multilingual_v2`)
+
+Voix de bibliothèque « Arabella - Mysterious and Emotive » (déjà présente sur le compte, catégorie
+`professional`). Réglages : `stability` 0,5 · `similarity_boost` 0,75 · **`speed` 0,9** (débit plus
+posé que la 1re version, qui était en « Ohdji accent » à `speed` 1,0).
 
 | Fichier | Texte | Durée |
 |---|---|---|
-| `voix-r4.mp3` | Samedi, sept heures. Les revendeurs sont déjà là. Ils ont quinze secondes par pièce. Eux, ils savent ce qu'elle vaut. Et toi ? | 6,58 s |
-| `voix-r5.mp3` | Avant de mettre ta veste à cinq euros sur Vintède… regarde ce qu'elle vaut vraiment. Une photo, quinze secondes, et tu connais son prix de revente. | 8,96 s |
-| `voix-r6.mp3` | Le secret des revendeurs, c'est pas d'acheter pas cher. C'est de connaître leur prix maximum. Prix de revente, moins les frais, moins ta marge. Au-dessus, tu passes. | 9,61 s |
+| `voix-r4.mp3` | Samedi, sept heures. Les revendeurs sont déjà là. Ils ont quinze secondes par pièce. Eux, ils savent ce qu'elle vaut. Et toi ? | 10,29 s |
+| `voix-r5.mp3` | Avant de mettre ta veste à cinq euros sur Vinted… regarde ce qu'elle vaut vraiment. Une photo, quinze secondes, et tu connais son prix de revente. | 10,16 s |
+| `voix-r5-alt.mp3` | Idem r5 avec « Vinted » écrit « Vinn-tid » (essai de prononciation à l'anglaise) | 10,48 s |
+| `voix-r6.mp3` | Le secret des revendeurs, c'est pas d'acheter pas cher. C'est de connaître leur prix maximum. Prix de revente, moins les frais, moins ta marge. Au-dessus, tu passes. | 12,25 s |
 
-Deux ajustements de prononciation, le kit n'a pas de dictionnaire d'alias :
-« 7 heures » écrit « sept heures », « Vinted » écrit « Vintède » (lecture française correcte).
+`voix-r5.mp3` est la version de référence (celle qui sera montée si DJIII ne tranche pas) ;
+`voix-r5-alt.mp3` est la variante à comparer à l'oreille. Voir le fil Slack du 04/12 pour les
+mesures de prononciation (F1/F2) et l'option dictionnaire IPA.
 
 ## Coût réel (relevé au solde treg, pas à l'estimation)
 
@@ -55,3 +61,10 @@ Solde treg : 51,26444 $ → 47,02444 $ = **4,24 $** exactement.
 - Musique : 6 × 0,04 $ = **0,24 $**
 - Voix off : **193 crédits ElevenLabs** (55 + 65 + 73), hors treg
 - Plafond demandé : 5,00 $ — consommé à 84,8 %
+
+## Reprise des voix off — 04/12/2026 (voix « Arabella »)
+
+- 4 rendus `eleven_multilingual_v2` : 55 (r4) + 64 (r5) + 65 (r5-alt) + 73 (r6) = **257 crédits**
+  relevés sur l'en-tête `character-cost`.
+- Essai supplémentaire avec dictionnaire de prononciation IPA `/ˈvɪntɪd/` : 62 crédits (non versionné).
+- Aucune génération vidéo ni musique dans cette reprise : **0 $ treg**.
