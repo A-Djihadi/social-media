@@ -45,13 +45,13 @@ posé que la 1re version, qui était en « Ohdji accent » à `speed` 1,0).
 | Fichier | Texte | Durée |
 |---|---|---|
 | `voix-r4.mp3` | Samedi, sept heures. Les revendeurs sont déjà là. Ils ont quinze secondes par pièce. Eux, ils savent ce qu'elle vaut. Et toi ? | 10,29 s |
-| `voix-r5.mp3` | Avant de mettre ta veste à cinq euros sur Vinted… regarde ce qu'elle vaut vraiment. Une photo, quinze secondes, et tu connais son prix de revente. | 10,16 s |
-| `voix-r5-alt.mp3` | Idem r5 avec « Vinted » écrit « Vinn-tid » (essai de prononciation à l'anglaise) | 10,48 s |
+| `voix-r5.mp3` | Avant de mettre ta veste à cinq euros sur Vinted… regarde ce qu'elle vaut vraiment. Une photo, quinze secondes, et tu connais son prix de revente. — « Vinted » prononcé à l'anglaise via dictionnaire IPA `/ˈvɪntɪd/` (`OYkipzNc0OelqHThsnyR`) | 9,43 s |
+| `voix-r5-alt.mp3` | Idem r5 avec « Vinted » écrit « Vinn-tid » (variante conservée pour comparaison) | 10,48 s |
 | `voix-r6.mp3` | Le secret des revendeurs, c'est pas d'acheter pas cher. C'est de connaître leur prix maximum. Prix de revente, moins les frais, moins ta marge. Au-dessus, tu passes. | 12,25 s |
 
-`voix-r5.mp3` est la version de référence (celle qui sera montée si DJIII ne tranche pas) ;
-`voix-r5-alt.mp3` est la variante à comparer à l'oreille. Voir le fil Slack du 04/12 pour les
-mesures de prononciation (F1/F2) et l'option dictionnaire IPA.
+`voix-r5.mp3` est la version de référence (« Vinted » à l'anglaise par dictionnaire IPA, validée par
+DJIII le 04/12) ; `voix-r5-alt.mp3` est la variante écrite « Vinn-tid », conservée pour comparaison.
+Mesures de prononciation (F1/F2) et détail des reprises : fil Slack du 04/12.
 
 ## Coût réel (relevé au solde treg, pas à l'estimation)
 
@@ -64,7 +64,7 @@ Solde treg : 51,26444 $ → 47,02444 $ = **4,24 $** exactement.
 
 ## Reprise des voix off — 04/12/2026 (voix « Arabella »)
 
-- 4 rendus `eleven_multilingual_v2` : 55 (r4) + 64 (r5) + 65 (r5-alt) + 73 (r6) = **257 crédits**
-  relevés sur l'en-tête `character-cost`.
-- Essai supplémentaire avec dictionnaire de prononciation IPA `/ˈvɪntɪd/` : 62 crédits (non versionné).
+- 5 rendus `eleven_multilingual_v2` : 55 (r4) + 64 (r5 « Vinted ») + 65 (r5-alt) + 73 (r6) + 62 (r5 refait
+  avec le dictionnaire IPA) = **319 crédits**, relevés sur l'en-tête `character-cost`.
+- Essai de voix « Arabella - Calm & Mature » : 55 crédits (non versionné).
 - Aucune génération vidéo ni musique dans cette reprise : **0 $ treg**.
