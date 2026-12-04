@@ -36,22 +36,44 @@ Reprise : **r5-2 uniquement**. La 1re prise affichait une étiquette avec du tex
 
 Durées réelles : 26,1 s à 30,8 s (r3 et r6 sous 30 s : boucler au montage).
 
-## Voix off — ElevenLabs « Arabella » (`Z3R5wn05IrDiVCyEkUrK`, `eleven_multilingual_v2`)
+## Voix off (v3, 04/12/2026) — ElevenLabs « Adina » (`FvmvwvObRqIHojkEGh5N`)
 
-Voix de bibliothèque « Arabella - Mysterious and Emotive » (déjà présente sur le compte, catégorie
-`professional`). Réglages : `stability` 0,5 · `similarity_boost` 0,75 · **`speed` 0,9** (débit plus
-posé que la 1re version, qui était en « Ohdji accent » à `speed` 1,0).
+Voix de bibliothèque « Adina - Young, Welcoming and Joyful », déjà présente sur le compte (catégorie
+`professional`) : aucun ajout, aucun slot consommé. Réglages : `stability` 0,5 · `similarity_boost` 0,75 ·
+**`speed` 0,9**. **Aucun dictionnaire de prononciation** dans les requêtes (pas de
+`pronunciation_dictionary_locators`).
 
-| Fichier | Texte | Durée |
-|---|---|---|
-| `voix-r4.mp3` | Samedi, sept heures. Les revendeurs sont déjà là. Ils ont quinze secondes par pièce. Eux, ils savent ce qu'elle vaut. Et toi ? | 10,29 s |
-| `voix-r5.mp3` | Avant de mettre ta veste à cinq euros sur Vinted… regarde ce qu'elle vaut vraiment. Une photo, quinze secondes, et tu connais son prix de revente. — « Vinted » prononcé à l'anglaise via dictionnaire IPA `/ˈvɪntɪd/` (`OYkipzNc0OelqHThsnyR`) | 9,43 s |
-| `voix-r5-alt.mp3` | Idem r5 avec « Vinted » écrit « Vinn-tid » (variante conservée pour comparaison) | 10,48 s |
-| `voix-r6.mp3` | Le secret des revendeurs, c'est pas d'acheter pas cher. C'est de connaître leur prix maximum. Prix de revente, moins les frais, moins ta marge. Au-dessus, tu passes. | 12,25 s |
+| Fichier | Modèle | Texte envoyé | Durée (ffprobe) | mean_volume |
+|---|---|---|---|---|
+| `voix-r4.mp3` | `eleven_multilingual_v2` | Samedi, sept heures. Les revendeurs sont déjà là. Ils ont quinze secondes par pièce. Eux, ils savent ce qu'elle vaut. Et toi ? | 8,36 s | −20,3 dB |
+| `voix-r5.mp3` | **`eleven_v3`** | Avant de mettre ta veste à cinq euros sur Vinted… regarde ce qu'elle vaut vraiment. Une photo, quinze secondes, et tu connais son prix de revente. | 8,91 s | −15,7 dB |
+| `voix-r6.mp3` | `eleven_multilingual_v2` | Le secret des revendeurs, c'est pas d'acheter pas cher. C'est de connaître leur prix maximum. Prix de revente, moins les frais, moins ta marge. Au-dessus, tu passes. | 10,68 s | −20,6 dB |
 
-`voix-r5.mp3` est la version de référence (« Vinted » à l'anglaise par dictionnaire IPA, validée par
-DJIII le 04/12) ; `voix-r5-alt.mp3` est la variante écrite « Vinn-tid », conservée pour comparaison.
-Mesures de prononciation (F1/F2) et détail des reprises : fil Slack du 04/12.
+Adina parle plus vite qu'Arabella : durées sous les cibles (≈ 10 / 10 / 12 s) malgré `speed` 0,9.
+r5 (v3) est ~5 dB plus fort que r4/r6 : à égaliser au montage.
+
+### Pourquoi plus de dictionnaire IPA
+En v2 (Arabella), le dictionnaire IPA `/ˈvɪntɪd/` a fait **disparaître** le mot « Vinted » de r5.
+`voix-r5-alt.mp3` (variante « Vinn-tid » de la v2) est supprimé, obsolète.
+
+### r5 — « Vinted » : variantes essayées (première qui passe retenue)
+Contrôles mesurés sur chaque MP3 : (a) transcription ElevenLabs Scribe (`scribe_v1`, sans `language_code`) ;
+(b) formants Praat (`parselmouth`, `to_formant_burg(max_number_of_formants=5, maximum_formant=5000)`) sur la
+voyelle tonique du mot, réussite si F2 > 1 900 Hz.
+
+| # | Variante | Scribe | F1 / F2 voyelle tonique (trames 10 ms) | Verdict |
+|---|---|---|---|---|
+| 1 | « Vinted » tel quel, `eleven_multilingual_v2` | « Vinted » ✅ | 2,51–2,58 s : F1 508–936 Hz, F2 1 088–1 239 Hz (nasal français) | ❌ (b) |
+| 2 | « Vinn-tid », `eleven_multilingual_v2` | « Vinted » ✅ | 2,56–2,68 s : F1 257–330 Hz, F2 747–1 207 Hz | ❌ (b) |
+| 3 | « Vinted » tel quel, **`eleven_v3`** (`speed` 0,9 accepté, HTTP 200) | « Vinted » ✅ | 1,92–1,97 s : F1 327 / 380 / 407 / 416 / 409 / 389 Hz, F2 2 432 / 2 560 / 2 421 / 2 374 / 2 330 / 2 270 Hz (moy. F1 388, F2 2 398) | ✅ **retenue** |
+
+Transcription Scribe de la variante retenue (langue détectée `fra`) :
+« Avant de mettre ta veste à 5 euros sur Vinted, regarde ce qu'elle vaut vraiment. Une photo, 15 secondes et tu connais son prix de revente. »
+(mot « Vinted, » à 1,92–2,36 s ; /n/ nasal à 1,98–2,07 s, F2 ≈ 550 Hz ; 2e voyelle 2,18–2,21 s, F2 ≈ 2 000–2 100 Hz.)
+
+### Crédits ElevenLabs (en-tête `character-cost`)
+r4 55 · r5 v1 64 · r5 v2 65 · r5 v3 64 · r6 73 = **321 crédits** (5 rendus). Scribe et lecture des voix : hors
+`character-cost`. 0 appel treg (aucune vidéo ni musique).
 
 ## Coût réel (relevé au solde treg, pas à l'estimation)
 
